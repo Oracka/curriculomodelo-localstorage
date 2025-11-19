@@ -1,0 +1,8 @@
+comecei a perceber que esse projeto tava errado por erro de intepretação da minha parte na ultima 
+prova front, e vendo o anunciado dessa atividade e dos requisitos, percebi que estava incompleto, 
+entao vou pelos corrigir
+
+- adição de darkmode 
+- colocar um domcontentloaded 
+- verificar se as info do formulario foram entregues ao console
+

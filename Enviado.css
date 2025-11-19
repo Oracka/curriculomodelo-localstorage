@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+ box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items:center;
+    background-image: url(Exploding_Watermelon.gif);
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center;
+}
+
+#modal {
+    position: fixed;
+    background: white;
+    padding: 20px;
+    width: 300px;
+    display: none;
+    background-color: rgba(38, 38, 124, 0.363);
+}
+ #modal.show { 
+    display: block; }
+
+ #lista {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: rgba(212, 245, 94, 0.274);
+        }
+
+#lista div {
+    background: rgba(34, 139, 34, 0.288);
+    padding: 6px;
+        }
+
+        #lbl{
+            background-color: rgba(65, 65, 194, 0.397);
+            color: aliceblue;
+        }
